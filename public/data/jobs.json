@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T20:23:41Z",
+  "generated_at": "2026-12-06T07:24:53Z",
   "jobs": [
     {
       "id": "83ba1afc1618f846",
@@ -25,7 +25,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132519/cocinero.aspx",
-      "verified_at": "2026-12-05T20:24:02Z",
+      "verified_at": "2026-12-06T07:25:13Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -123,7 +123,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132527/jefe-de-bodega.aspx",
-      "verified_at": "2026-12-05T20:24:00Z",
+      "verified_at": "2026-12-06T07:25:11Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -221,7 +221,7 @@
       "expires": "2026-12-14",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132528/ingeniero-quimico.aspx",
-      "verified_at": "2026-12-05T20:23:58Z",
+      "verified_at": "2026-12-06T07:25:09Z",
       "clarity": {
         "score": 60,
         "stars": 3,
@@ -319,7 +319,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132517/otros-empleos.aspx",
-      "verified_at": "2026-12-05T20:23:56Z",
+      "verified_at": "2026-12-06T07:25:07Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -417,7 +417,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132535/trade-marketing.aspx",
-      "verified_at": "2026-12-05T20:23:54Z",
+      "verified_at": "2026-12-06T07:25:05Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -515,7 +515,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132539/facturador.aspx",
-      "verified_at": "2026-12-05T20:23:52Z",
+      "verified_at": "2026-12-06T07:25:03Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -613,7 +613,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132543/auxiliar-de-bodega.aspx",
-      "verified_at": "2026-12-05T20:23:50Z",
+      "verified_at": "2026-12-06T07:25:02Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -711,7 +711,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132548/mercaderista-merchandiser.aspx",
-      "verified_at": "2026-12-05T20:23:48Z",
+      "verified_at": "2026-12-06T07:24:59Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -809,7 +809,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132550/disenador-grafico.aspx",
-      "verified_at": "2026-12-05T20:23:46Z",
+      "verified_at": "2026-12-06T07:24:58Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -907,7 +907,7 @@
       "expires": "2027-01-19",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132553/director-de-recursos-humanos.aspx",
-      "verified_at": "2026-12-05T20:23:44Z",
+      "verified_at": "2026-12-06T07:24:56Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -1005,7 +1005,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132482/cobrador.aspx",
-      "verified_at": "2026-12-05T20:24:18Z",
+      "verified_at": "2026-12-06T07:25:29Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1103,7 +1103,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132484/asesor-de-credito.aspx",
-      "verified_at": "2026-12-05T20:24:16Z",
+      "verified_at": "2026-12-06T07:25:27Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1201,7 +1201,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132502/supervisor-de-mantenimiento.aspx",
-      "verified_at": "2026-12-05T20:24:14Z",
+      "verified_at": "2026-12-06T07:25:25Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1299,7 +1299,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132418/administrador.aspx",
-      "verified_at": "2026-12-05T20:24:12Z",
+      "verified_at": "2026-12-06T07:25:23Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1397,7 +1397,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132503/ejecutivo-de-ventas.aspx",
-      "verified_at": "2026-12-05T20:24:10Z",
+      "verified_at": "2026-12-06T07:25:21Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1495,7 +1495,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132506/ejecutivo-de-ventas.aspx",
-      "verified_at": "2026-12-05T20:24:08Z",
+      "verified_at": "2026-12-06T07:25:19Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1593,7 +1593,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132512/soporte-tecnico.aspx",
-      "verified_at": "2026-12-05T20:24:06Z",
+      "verified_at": "2026-12-06T07:25:17Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1691,7 +1691,7 @@
       "expires": "2027-01-18",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1132513/ejecutivo-de-telemarketing.aspx",
-      "verified_at": "2026-12-05T20:24:04Z",
+      "verified_at": "2026-12-06T07:25:15Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1787,7 +1787,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/29653b1c-b759-43b5-b623-5880602a69d4",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1881,7 +1881,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/a9dae1d4-c7ba-4cb1-a0b5-26871d09fd43",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1975,7 +1975,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/ef4bd2bf-ff5d-4ca8-a3a9-0d3869066319",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2069,7 +2069,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/6d120842-6126-407d-810a-98de64a4f885",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2163,7 +2163,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/2d389ccd-21b7-4bbe-815d-fbcc173bd533",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2259,7 +2259,7 @@
       "expires": null,
       "source": "ats-smartrecruiters-deliveryhero",
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000159969084-content-specialist-trade-marketing",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "requirements": "Se valorarán conocimientos en Marketing, Comunicación, Publicidad o afines. Dominio de herramientas G-Suite y Excel, y sólidos conocimientos en Content Marketing, Paid Media y Project Management. Entendimiento del ecosistema digital, tendencias de mercado y comportamiento del usuario para ejecutar estrategias comerciales y de marca. Desafíos de nivel medio asociados a la optimización de pautas, cumplimiento de métricas e imprevistos de campaña, operando con un alto grado de independencia y autonomía Habilidades de comunicación para interactuar con agencias, influencers y equipos internos. Asertividad y capacidad de persuasión para a",
       "benefits": "En PedidosYa, el impacto no se mide solo en resultados sino en cómo los alcanzamos. Buscamos al mejor talento: personas que vibren con nuestros valores, la forma en la que pensamos, decidimos y colaboramos todos los días. Lo que lográs es clave, pero el “cómo” lo hacés es lo que nos define. Jugando en equipo, hacemos que el negocio y nuestro ecosistema sigan creciendo, mientras le simplificamos el día a día a millones de personas. 👉 Conocé nuestros valores aquí . La diversida",
       "clarity": {
@@ -2365,7 +2365,7 @@
       "expires": null,
       "source": "ats-smartrecruiters-deliveryhero",
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000159456468-logistics-manager",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "requirements": "Profesionales graduados/as de carreras como Administración de Empresas, Economía, Ingeniería Industrial o áreas afines (excluyente). Experiencia laboral comprobable de al menos tres años en roles de gestión o coordinación operativa (excluyente). Dominio avanzado de Excel y conocimiento sólido de SQL para el análisis y toma de decisiones basadas en datos (excluyente). Experiencia previa liderando y desarrollando equipos de trabajo. Se valorará positivamente el conocimiento en herramientas de Office, IA y tableros de analisis de datos.",
       "benefits": "En PedidosYa, el impacto no se mide solo en resultados sino en cómo los alcanzamos. Buscamos al mejor talento: personas que vibren con nuestros valores, la forma en la que pensamos, decidimos y colaboramos todos los días. Lo que lográs es clave, pero el “cómo” lo hacés es lo que nos define. Jugando en equipo, hacemos que el negocio y nuestro ecosistema sigan creciendo, mientras le simplificamos el día a día a millones de personas. 👉 Conocé nuestros valores aquí . La diversida",
       "clarity": {
@@ -2473,7 +2473,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/886f2cd0-2782-483b-9308-9f885f60165c",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 70,
         "stars": 4,
@@ -2546,100 +2546,6 @@
       }
     },
     {
-      "id": "1ba549e0f529a484",
-      "title": "WordPress Developer",
-      "company": "Hire Hangar",
-      "location": "Nicaragua",
-      "department": "Nicaragua",
-      "address": null,
-      "maps": {
-        "precision": "none",
-        "reason": "Trabajo remoto: no se publica sede presencial"
-      },
-      "category": "Tecnología",
-      "modality": "Remoto",
-      "type": "Contract",
-      "salary": "$1.5K – $2K per month",
-      "summary": "Join Hire Hangar and work with fast-growing global companies while building a long-term career. Job Title WordPress Developer Location Remote Time Zone US Time Zones (EST–PST) Role Overview We are looking for a skilled WordPress Developer to manage and maintain a large portfolio ",
-      "published_at": "2026-10-21",
-      "last_modified_at": null,
-      "expires": null,
-      "source": "ats-ashby-hirehangar",
-      "url": "https://jobs.ashbyhq.com/hirehangar/e4619e61-dd97-4f86-9e9f-909694d85f90",
-      "verified_at": "2026-12-05T20:23:41Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "missing": [
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Tecnología",
-        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
-        "cv": [
-          "Indicá herramientas que manejás realmente y tu nivel.",
-          "Enlazá portafolio o repositorios propios, si existen.",
-          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
-        ],
-        "interview": [
-          "¿Cómo diagnosticarías un problema que nunca viste?",
-          "¿Qué medidas tomás para proteger datos?",
-          "Contá una mejora técnica que hayas implementado."
-        ],
-        "ask_employer": [
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
       "id": "a018b52ef39e308f",
       "title": "Account Executive, Technology Consulting – Remote, Latin America",
       "company": "Bluelight Consulting",
@@ -2660,7 +2566,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/136d8126-0576-4705-afe5-7f6f024f4712",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -2753,7 +2659,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/259bfe17-08df-416b-983e-2f359ec5305a",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -2846,7 +2752,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/2a591c14-216c-4b12-b75f-37de64dc24ef",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -2939,7 +2845,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/60af5265-976d-40a4-a37e-d33f545e2ef2",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3032,7 +2938,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4aa08bb3-14e5-4bba-9165-64857ba4a2f8",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3125,7 +3031,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/3d8566d6-a539-4987-b5e5-5009e4c2c3ef",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3218,7 +3124,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4e046f3b-9e8f-4f50-bffa-51a287f24c51",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3311,7 +3217,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/7efb50ba-07c0-4947-9c7f-5c57662a2d20",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3404,7 +3310,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/d3380f72-9d7f-48ba-9974-b6f6b574fa22",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3477,378 +3383,6 @@
       }
     },
     {
-      "id": "7f3046b59f8dc859",
-      "title": "Full Stack Laravel + React Developer - Remote, Latin America",
-      "company": "Bluelight Consulting",
-      "location": "Granada, Nicaragua",
-      "department": "Granada",
-      "address": null,
-      "maps": {
-        "precision": "none",
-        "reason": "Trabajo remoto: no se publica sede presencial"
-      },
-      "category": "Tecnología",
-      "modality": "Remoto",
-      "type": "Full-Time",
-      "salary": null,
-      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
-      "published_at": null,
-      "last_modified_at": null,
-      "expires": null,
-      "source": "ats-lever-bluelightconsulting",
-      "url": "https://jobs.lever.co/bluelightconsulting/476d787d-2b7a-455e-9d5a-562279e11e0a",
-      "verified_at": "2026-12-05T20:23:41Z",
-      "clarity": {
-        "score": 75,
-        "stars": 4,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "missing": [
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Tecnología",
-        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
-        "cv": [
-          "Indicá herramientas que manejás realmente y tu nivel.",
-          "Enlazá portafolio o repositorios propios, si existen.",
-          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
-        ],
-        "interview": [
-          "¿Cómo diagnosticarías un problema que nunca viste?",
-          "¿Qué medidas tomás para proteger datos?",
-          "Contá una mejora técnica que hayas implementado."
-        ],
-        "ask_employer": [
-          "¿Cuál es el salario, moneda y frecuencia de pago?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "44f00a716d8bc7d8",
-      "title": "Full Stack Laravel + React Developer - Remote, Latin America",
-      "company": "Bluelight Consulting",
-      "location": "Masaya, Nicaragua",
-      "department": "Masaya",
-      "address": null,
-      "maps": {
-        "precision": "none",
-        "reason": "Trabajo remoto: no se publica sede presencial"
-      },
-      "category": "Tecnología",
-      "modality": "Remoto",
-      "type": "Full-Time",
-      "salary": null,
-      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
-      "published_at": null,
-      "last_modified_at": null,
-      "expires": null,
-      "source": "ats-lever-bluelightconsulting",
-      "url": "https://jobs.lever.co/bluelightconsulting/9ab4a6e4-5703-4273-8405-7a889723a745",
-      "verified_at": "2026-12-05T20:23:41Z",
-      "clarity": {
-        "score": 75,
-        "stars": 4,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "missing": [
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Tecnología",
-        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
-        "cv": [
-          "Indicá herramientas que manejás realmente y tu nivel.",
-          "Enlazá portafolio o repositorios propios, si existen.",
-          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
-        ],
-        "interview": [
-          "¿Cómo diagnosticarías un problema que nunca viste?",
-          "¿Qué medidas tomás para proteger datos?",
-          "Contá una mejora técnica que hayas implementado."
-        ],
-        "ask_employer": [
-          "¿Cuál es el salario, moneda y frecuencia de pago?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "e57ffb4f61d7ea91",
-      "title": "Full Stack Laravel + React Developer - Remote, Latin America",
-      "company": "Bluelight Consulting",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "none",
-        "reason": "Trabajo remoto: no se publica sede presencial"
-      },
-      "category": "Tecnología",
-      "modality": "Remoto",
-      "type": "Full-Time",
-      "salary": null,
-      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
-      "published_at": null,
-      "last_modified_at": null,
-      "expires": null,
-      "source": "ats-lever-bluelightconsulting",
-      "url": "https://jobs.lever.co/bluelightconsulting/b48f4523-d265-483b-89cf-47c8c1018285",
-      "verified_at": "2026-12-05T20:23:41Z",
-      "clarity": {
-        "score": 75,
-        "stars": 4,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "missing": [
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Tecnología",
-        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
-        "cv": [
-          "Indicá herramientas que manejás realmente y tu nivel.",
-          "Enlazá portafolio o repositorios propios, si existen.",
-          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
-        ],
-        "interview": [
-          "¿Cómo diagnosticarías un problema que nunca viste?",
-          "¿Qué medidas tomás para proteger datos?",
-          "Contá una mejora técnica que hayas implementado."
-        ],
-        "ask_employer": [
-          "¿Cuál es el salario, moneda y frecuencia de pago?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "e4b7c54c48fe8ddc",
-      "title": "Full Stack Laravel + React Developer - Remote, Latin America",
-      "company": "Bluelight Consulting",
-      "location": "León, Nicaragua",
-      "department": "León",
-      "address": null,
-      "maps": {
-        "precision": "none",
-        "reason": "Trabajo remoto: no se publica sede presencial"
-      },
-      "category": "Tecnología",
-      "modality": "Remoto",
-      "type": "Full-Time",
-      "salary": null,
-      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
-      "published_at": null,
-      "last_modified_at": null,
-      "expires": null,
-      "source": "ats-lever-bluelightconsulting",
-      "url": "https://jobs.lever.co/bluelightconsulting/ee64f62b-1850-4d5c-b6bc-54c4b8b62968",
-      "verified_at": "2026-12-05T20:23:41Z",
-      "clarity": {
-        "score": 75,
-        "stars": 4,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "missing": [
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Tecnología",
-        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
-        "cv": [
-          "Indicá herramientas que manejás realmente y tu nivel.",
-          "Enlazá portafolio o repositorios propios, si existen.",
-          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
-        ],
-        "interview": [
-          "¿Cómo diagnosticarías un problema que nunca viste?",
-          "¿Qué medidas tomás para proteger datos?",
-          "Contá una mejora técnica que hayas implementado."
-        ],
-        "ask_employer": [
-          "¿Cuál es el salario, moneda y frecuencia de pago?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
       "id": "1eafd4cb31cb8300",
       "title": "Golang + React Developer - Remote, Latin America",
       "company": "Bluelight Consulting",
@@ -3869,7 +3403,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/afcca9eb-1385-455d-beb6-00f0bd7db1d6",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3962,7 +3496,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/cf3f9cad-495e-45a6-9fda-61427668ba76",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4055,7 +3589,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/e1ebca95-ecaf-4cd5-bfc5-2d1f721c3d0b",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4148,7 +3682,379 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/fa205f5d-0d03-48b1-a7d9-345e9c866e8d",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
+      "clarity": {
+        "score": 75,
+        "stars": 4,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "missing": [
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Tecnología",
+        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
+        "cv": [
+          "Indicá herramientas que manejás realmente y tu nivel.",
+          "Enlazá portafolio o repositorios propios, si existen.",
+          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
+        ],
+        "interview": [
+          "¿Cómo diagnosticarías un problema que nunca viste?",
+          "¿Qué medidas tomás para proteger datos?",
+          "Contá una mejora técnica que hayas implementado."
+        ],
+        "ask_employer": [
+          "¿Cuál es el salario, moneda y frecuencia de pago?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "2fc8ec98c026787f",
+      "title": "Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelight Consulting",
+      "location": "Managua, Nicaragua",
+      "department": "Managua",
+      "address": null,
+      "maps": {
+        "precision": "none",
+        "reason": "Trabajo remoto: no se publica sede presencial"
+      },
+      "category": "Tecnología",
+      "modality": "Remoto",
+      "type": "Full-Time",
+      "salary": null,
+      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
+      "published_at": null,
+      "last_modified_at": null,
+      "expires": null,
+      "source": "ats-lever-bluelightconsulting",
+      "url": "https://jobs.lever.co/bluelightconsulting/5dcf33db-e57c-414c-a4f6-ff34a152f29e",
+      "verified_at": "2026-12-06T07:24:53Z",
+      "clarity": {
+        "score": 75,
+        "stars": 4,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "missing": [
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Tecnología",
+        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
+        "cv": [
+          "Indicá herramientas que manejás realmente y tu nivel.",
+          "Enlazá portafolio o repositorios propios, si existen.",
+          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
+        ],
+        "interview": [
+          "¿Cómo diagnosticarías un problema que nunca viste?",
+          "¿Qué medidas tomás para proteger datos?",
+          "Contá una mejora técnica que hayas implementado."
+        ],
+        "ask_employer": [
+          "¿Cuál es el salario, moneda y frecuencia de pago?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "19857faeceba9a84",
+      "title": "Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelight Consulting",
+      "location": "León, Nicaragua",
+      "department": "León",
+      "address": null,
+      "maps": {
+        "precision": "none",
+        "reason": "Trabajo remoto: no se publica sede presencial"
+      },
+      "category": "Tecnología",
+      "modality": "Remoto",
+      "type": "Full-Time",
+      "salary": null,
+      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
+      "published_at": null,
+      "last_modified_at": null,
+      "expires": null,
+      "source": "ats-lever-bluelightconsulting",
+      "url": "https://jobs.lever.co/bluelightconsulting/7fa425ac-2882-478b-8807-cdadde3eb21b",
+      "verified_at": "2026-12-06T07:24:53Z",
+      "clarity": {
+        "score": 75,
+        "stars": 4,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "missing": [
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Tecnología",
+        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
+        "cv": [
+          "Indicá herramientas que manejás realmente y tu nivel.",
+          "Enlazá portafolio o repositorios propios, si existen.",
+          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
+        ],
+        "interview": [
+          "¿Cómo diagnosticarías un problema que nunca viste?",
+          "¿Qué medidas tomás para proteger datos?",
+          "Contá una mejora técnica que hayas implementado."
+        ],
+        "ask_employer": [
+          "¿Cuál es el salario, moneda y frecuencia de pago?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "6deefbe46c6ce160",
+      "title": "Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelight Consulting",
+      "location": "Granada, Nicaragua",
+      "department": "Granada",
+      "address": null,
+      "maps": {
+        "precision": "none",
+        "reason": "Trabajo remoto: no se publica sede presencial"
+      },
+      "category": "Tecnología",
+      "modality": "Remoto",
+      "type": "Full-Time",
+      "salary": null,
+      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
+      "published_at": null,
+      "last_modified_at": null,
+      "expires": null,
+      "source": "ats-lever-bluelightconsulting",
+      "url": "https://jobs.lever.co/bluelightconsulting/a85da7c7-d21a-4ef0-9f42-045e1dce9dd9",
+      "verified_at": "2026-12-06T07:24:53Z",
+      "clarity": {
+        "score": 75,
+        "stars": 4,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "missing": [
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Tecnología",
+        "focus": "Prepará evidencia técnica breve y comprensible de proyectos auténticos.",
+        "cv": [
+          "Indicá herramientas que manejás realmente y tu nivel.",
+          "Enlazá portafolio o repositorios propios, si existen.",
+          "Explicá resultados verificables: rendimiento, automatización o incidencias resueltas."
+        ],
+        "interview": [
+          "¿Cómo diagnosticarías un problema que nunca viste?",
+          "¿Qué medidas tomás para proteger datos?",
+          "Contá una mejora técnica que hayas implementado."
+        ],
+        "ask_employer": [
+          "¿Cuál es el salario, moneda y frecuencia de pago?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "00e8e32a67560f62",
+      "title": "Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelight Consulting",
+      "location": "Masaya, Nicaragua",
+      "department": "Masaya",
+      "address": null,
+      "maps": {
+        "precision": "none",
+        "reason": "Trabajo remoto: no se publica sede presencial"
+      },
+      "category": "Tecnología",
+      "modality": "Remoto",
+      "type": "Full-Time",
+      "salary": null,
+      "summary": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satis",
+      "published_at": null,
+      "last_modified_at": null,
+      "expires": null,
+      "source": "ats-lever-bluelightconsulting",
+      "url": "https://jobs.lever.co/bluelightconsulting/c6108dc5-d841-4020-9a7c-7be0976c995e",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4241,7 +4147,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/9db7cfe9-e1af-401f-b4c7-9187b36c7ff4",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4334,7 +4240,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4c13712f-487d-4ad0-b94c-4b6da21d3582",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4427,7 +4333,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/52262460-4228-4d92-9e7a-d29441207605",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4520,7 +4426,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/b547a965-7274-42d9-b881-f7d8618dce1e",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4613,7 +4519,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/d901dfb6-3d68-4833-9e7d-4cddacc76dd3",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4706,7 +4612,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/10edec87-d9df-47c0-b2bb-78808dbe8f1e",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4799,7 +4705,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/27cda4ee-5ab6-4474-aff2-7d2f8a774c1f",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4892,7 +4798,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/ce0dc394-31ba-47a7-91bc-a9ba45349028",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4985,7 +4891,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/d999a609-4bb6-449d-8e8a-9d297f17c503",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5078,7 +4984,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/94d0e117-0f91-493e-9e22-71f19f0cba85",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5171,7 +5077,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/c6cd2838-4d84-4116-9b33-92976b159c3b",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5264,7 +5170,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/e93b54d0-6183-4bac-a344-5e0c1365b9d8",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5357,7 +5263,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/eeffd76c-5058-42a4-90d6-68fb7757fd3b",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5452,7 +5358,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/65d38f9c-aeca-4078-b3ea-304b9b71b0d1",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -5549,7 +5455,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/8b2bfad6-d953-43f2-acdd-dd164f3f66fb",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -5646,7 +5552,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/278fc1d7-94ec-464e-bdc7-5a459ca02e3a",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -5741,7 +5647,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5150246007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -5834,7 +5740,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5118072007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -5927,7 +5833,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5310588007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6020,7 +5926,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259052007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6113,7 +6019,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5208655007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6206,7 +6112,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5216475007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6299,7 +6205,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5228923007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6392,7 +6298,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5119495007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6485,7 +6391,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5150186007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6578,7 +6484,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5119294007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6671,7 +6577,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259021007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6764,7 +6670,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259468007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6857,7 +6763,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5262679007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -6950,7 +6856,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5306767007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7043,7 +6949,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220527007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7136,7 +7042,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259029007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7229,7 +7135,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220262007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7322,7 +7228,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259446007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7415,7 +7321,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5224376007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7508,7 +7414,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5093540007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7601,7 +7507,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5310589007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7694,7 +7600,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5136563007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7787,7 +7693,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220617007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7880,7 +7786,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259057007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7973,7 +7879,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220676007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8066,7 +7972,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5257406007",
-      "verified_at": "2026-12-05T20:23:41Z",
+      "verified_at": "2026-12-06T07:24:53Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8149,7 +8055,7 @@
       "focus": "Oficios y empleo local",
       "color": "#fbbf7a",
       "last_success": null,
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "no_disponible",
       "jobs_count": 0
     },
@@ -8161,8 +8067,8 @@
       "collection": "crawler",
       "focus": "Empresas y profesionales",
       "color": "#b8b5ff",
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
       "jobs_count": 18
     },
@@ -8319,7 +8225,7 @@
       "focus": "ONG y cooperación humanitaria",
       "color": "#f3a7a7",
       "last_success": null,
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "requiere_configuracion",
       "jobs_count": 0
     },
@@ -8355,8 +8261,8 @@
         "Granada, Nicaragua",
         "Masaya, Nicaragua"
       ],
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
       "jobs_count": 30
     },
@@ -8377,8 +8283,8 @@
       "locations": [
         "Managua, Nicaragua"
       ],
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
       "jobs_count": 3
     },
@@ -8400,8 +8306,8 @@
       "locations": [
         "Remote - Nicaragua"
       ],
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
       "jobs_count": 26
     },
@@ -8422,10 +8328,10 @@
       "locations": [
         "Nicaragua - Managua"
       ],
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
-      "jobs_count": 7
+      "jobs_count": 6
     },
     {
       "id": "ats-smartrecruiters-deliveryhero",
@@ -8444,15 +8350,15 @@
       "locations": [
         "Managua, Nicaragua"
       ],
-      "last_success": "2026-12-05T20:23:41Z",
-      "last_attempt": "2026-12-05T20:23:41Z",
+      "last_success": "2026-12-06T07:24:53Z",
+      "last_attempt": "2026-12-06T07:24:53Z",
       "status": "actualizada",
       "jobs_count": 2
     }
   ],
   "facets": {
     "department": {
-      "Nicaragua": 33,
+      "Nicaragua": 32,
       "Managua": 27,
       "León": 9,
       "Granada": 8,
@@ -8461,21 +8367,21 @@
     },
     "category": {
       "Otros": 55,
-      "Tecnología": 15,
+      "Tecnología": 14,
       "Ventas": 11,
       "Industria": 2,
       "Logística": 2,
       "Servicios": 1
     },
     "modality": {
-      "Remoto": 63,
+      "Remoto": 62,
       "No especificada": 23
     },
     "source": {
       "ats-lever-bluelightconsulting": 30,
       "ats-greenhouse-powerdigitalmarketing": 26,
       "tecoloco": 18,
-      "ats-ashby-hirehangar": 7,
+      "ats-ashby-hirehangar": 6,
       "ats-lever-freebalance.com": 3,
       "ats-smartrecruiters-deliveryhero": 2
     }
@@ -8505,7 +8411,7 @@
       "ats-ashby-hirehangar": "actualizada",
       "ats-smartrecruiters-deliveryhero": "actualizada"
     },
-    "indexed_count": 86,
+    "indexed_count": 85,
     "methodology": "Solo ofertas individuales. Estrellas = claridad del anuncio, no prestigio ni identidad confirmada del empleador. La ubicación puede ser aproximada."
   }
 }
