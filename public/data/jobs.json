@@ -1,7 +1,791 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T05:28:10Z",
+  "generated_at": "2026-12-21T15:01:08Z",
   "jobs": [
+    {
+      "id": "244dbc75dec3a952",
+      "title": "Auxiliar de Ruta",
+      "company": "Casa Mcgregor",
+      "location": "Chontales, Nicaragua",
+      "department": "Chontales",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Chontales, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Otros",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 100–100",
+      "summary": "Nombre del Puesto: Auxiliar de Ruta Nivel Académico: Bachiller o Técnico Experiencia Laboral: Manejo de Inventario, Paquetería Experiencia Mínima: 1 Año en Puestos Similares Licencia de Conducir: Categoría 4A Importante: Residir en Juigalpa",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136152/auxiliar-de-bodega.aspx",
+      "verified_at": "2026-12-21T15:01:25Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
+        "cv": [
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
+        ],
+        "interview": [
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "4a57d13d2c66f7b7",
+      "title": "Asistente Entregador de Ruta",
+      "company": "Casa Mcgregor",
+      "location": "Chontales, Nicaragua",
+      "department": "Chontales",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Chontales, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Otros",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 100–100",
+      "summary": "Nombre del Puesto : Asistente Entregador de Ruta Nivel Académico: Bachiller Experiencia Laboral: Auxiliar de Reparto, Entregador Experiencia Mínima: 1 Año en Puestos Similares Licencia de Conducir: Categoría 4A Importante: Residir en Juigalpa",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136153/auxiliar-de-bodega.aspx",
+      "verified_at": "2026-12-21T15:01:23Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
+        "cv": [
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
+        ],
+        "interview": [
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "63bb478154a2cc36",
+      "title": "Analista de Crédito para TIPITAPA",
+      "company": "FAMA S.A.",
+      "location": "Managua, Nicaragua",
+      "department": "Managua",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Managua, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Ventas",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 300–600",
+      "summary": "Funciones: Colocar y recuperar créditos en el segmento micro empresarial dentro de la zona de influencia asignada por el Gerente de Sucursal, garantizado el correcto análisis de crédito basado en elementos cualitativos y cuantitativos del cliente de acuerdo con los tiempos de rep",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136155/analista-de-credito.aspx",
+      "verified_at": "2026-12-21T15:01:21Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Ventas",
+        "focus": "Destacá atención al público, comunicación y resultados de servicio.",
+        "cv": [
+          "Describí tu experiencia real atendiendo clientes.",
+          "Indicá resultados medibles si contás con registros.",
+          "Señalá el manejo de caja o inventario solo cuando aplique."
+        ],
+        "interview": [
+          "¿Qué hacés ante un cliente molesto?",
+          "¿Cómo explicás un producto que no conocés?",
+          "¿Cómo mantenés una atención respetuosa bajo presión?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "f55ef2bc5d5c7847",
+      "title": "Gestor de Cobro para Tipitapa",
+      "company": "FAMA S.A.",
+      "location": "Managua, Nicaragua",
+      "department": "Managua",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Managua, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Otros",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 300–350",
+      "summary": "Funciones : Ejecutar el proceso de Gestión de Cobro administrativo de la sucursal asignada, de acuerdo a las políticas internas y a la reglamentación externa, para garantizar la recuperación del dinero desembolsado por la institución. Requisitos indispensables: Estudiante univers",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136157/gestor-de-cobros.aspx",
+      "verified_at": "2026-12-21T15:01:19Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
+        "cv": [
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
+        ],
+        "interview": [
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "aa952a5586ca34e7",
+      "title": "Analista de Crédito para JUIGALPA",
+      "company": "FAMA S.A.",
+      "location": "Chontales, Nicaragua",
+      "department": "Chontales",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Chontales, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Ventas",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 300–600",
+      "summary": "Funciones: Colocar y recuperar créditos en el segmento micro empresarial dentro de la zona de influencia asignada por el Gerente de Sucursal, garantizado el correcto análisis de crédito basado en elementos cualitativos y cuantitativos del cliente de acuerdo con los tiempos de rep",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136159/analista-de-credito.aspx",
+      "verified_at": "2026-12-21T15:01:17Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Ventas",
+        "focus": "Destacá atención al público, comunicación y resultados de servicio.",
+        "cv": [
+          "Describí tu experiencia real atendiendo clientes.",
+          "Indicá resultados medibles si contás con registros.",
+          "Señalá el manejo de caja o inventario solo cuando aplique."
+        ],
+        "interview": [
+          "¿Qué hacés ante un cliente molesto?",
+          "¿Cómo explicás un producto que no conocés?",
+          "¿Cómo mantenés una atención respetuosa bajo presión?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "5a7eb7511baa76a3",
+      "title": "JEFE DE TIENDA ESTELÍ",
+      "company": "UNICOMER, S.A.",
+      "location": "Estelí, Nicaragua",
+      "department": "Estelí",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Estelí, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Otros",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 1–1",
+      "summary": "MISIÓN: Dirigir y administrar Las operaciones y recursos de la tienda asignada de acuerdo a políticas, procedimientos y estrategias fijadas por la empresa con el fin de alcanzar las metas y márgenes de venta de tienda y líneas de producto. FUNCIONES: Elaborar Plan de acción a ven",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136158/sub-gerente-de-tienda-sucursal.aspx",
+      "verified_at": "2026-12-21T15:01:15Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
+        "cv": [
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
+        ],
+        "interview": [
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "181ccd2e2192e59c",
+      "title": "COORDINADOR DE CARNICERIA MP ESTELI",
+      "company": "WAL-MART",
+      "location": "Estelí, Nicaragua",
+      "department": "Estelí",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Estelí, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Otros",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 400–400",
+      "summary": "Objetivo del puesto: Garantizar la adecuada operación del área de perecederos, asegurando la disponibilidad, calidad, inocuidad y correcta rotación de los productos, contribuyendo al cumplimiento de los objetivos de ventas, reducción de merma y satisfacción de los clientes. Princ",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136163/jefe-de-cocina.aspx",
+      "verified_at": "2026-12-21T15:01:13Z",
+      "clarity": {
+        "score": 85,
+        "stars": 5,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
+        "cv": [
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
+        ],
+        "interview": [
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
+    {
+      "id": "d82b582af859e737",
+      "title": "CONDUCTOR DE REPARTO 4A Y 5A",
+      "company": "Confidencial",
+      "location": "Managua, Nicaragua",
+      "department": "Managua",
+      "address": null,
+      "maps": {
+        "precision": "region",
+        "query": "Managua, Nicaragua",
+        "label": "Zona aproximada, no sede de trabajo",
+        "evidence": "anuncio_original"
+      },
+      "category": "Logística",
+      "modality": "No especificada",
+      "type": "No especificado",
+      "salary": "USD 300–380",
+      "summary": "CONDUCTOR DE REPARTO Estamos en búsqueda de Conductor de Reparto responsable, puntual y comprometido, con experiencia en distribución de productos, conocimiento de rutas a nivel nacional y una excelente actitud de servicio al cliente. Funciones principales Realizar la entrega opo",
+      "published_at": "2026-12-21",
+      "last_modified_at": null,
+      "expires": "2027-02-04",
+      "source": "tecoloco",
+      "url": "https://www.tecoloco.com.ni/1136169/chofer.aspx",
+      "verified_at": "2026-12-21T15:01:11Z",
+      "clarity": {
+        "score": 65,
+        "stars": 4,
+        "basis": "claridad_del_anuncio",
+        "present": [
+          {
+            "key": "puesto",
+            "label": "Puesto definido",
+            "points": 25
+          },
+          {
+            "key": "zona",
+            "label": "Departamento identificado",
+            "points": 15
+          },
+          {
+            "key": "salario",
+            "label": "Remuneración publicada",
+            "points": 15
+          },
+          {
+            "key": "fecha",
+            "label": "Fecha de publicación",
+            "points": 10
+          }
+        ],
+        "missing": [
+          {
+            "key": "empresa",
+            "label": "Nombre del empleador",
+            "points": 20
+          },
+          {
+            "key": "modalidad",
+            "label": "Modalidad publicada",
+            "points": 10
+          },
+          {
+            "key": "contrato",
+            "label": "Tipo de contrato",
+            "points": 5
+          }
+        ],
+        "employer_verified": false,
+        "employer_evidence": null,
+        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
+      },
+      "career_guide": {
+        "version": 1,
+        "basis": "recomendaciones_generales_por_oficio",
+        "occupation_area": "Logística",
+        "focus": "Puntualidad, seguridad y control de existencias importan en operaciones.",
+        "cv": [
+          "Detallá tipos de inventario o despacho que manejaste.",
+          "Indicá licencias vigentes solo si el puesto las exige y las tenés.",
+          "Describí prácticas reales de seguridad y orden."
+        ],
+        "interview": [
+          "¿Qué harías ante una diferencia de inventario?",
+          "¿Cómo priorizás entregas con plazos distintos?",
+          "¿Cómo prevenís accidentes durante la jornada?"
+        ],
+        "ask_employer": [
+          "¿La modalidad es presencial, híbrida o remota?",
+          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
+          "¿Cuáles son las habilidades indispensables para postular?"
+        ],
+        "published_fields": [
+          "Salario publicado"
+        ],
+        "documented_terms": [],
+        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
+      }
+    },
     {
       "id": "0eeb60be2c2565fa",
       "title": "PASANTE DE COMPENSACION Y BENEFICIOS",
@@ -25,7 +809,7 @@
       "expires": "2027-02-03",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136118/asistente-de-recursos-humanos.aspx",
-      "verified_at": "2026-12-21T05:28:21Z",
+      "verified_at": "2026-12-21T15:01:37Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -123,7 +907,7 @@
       "expires": "2027-02-03",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136119/asistente-de-recursos-humanos.aspx",
-      "verified_at": "2026-12-21T05:28:19Z",
+      "verified_at": "2026-12-21T15:01:35Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -221,7 +1005,7 @@
       "expires": "2026-12-30",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136126/jardinero.aspx",
-      "verified_at": "2026-12-21T05:28:17Z",
+      "verified_at": "2026-12-21T15:01:33Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -319,7 +1103,7 @@
       "expires": "2027-02-03",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136128/jefe-o-encargado-de-exportaciones-importaciones.aspx",
-      "verified_at": "2026-12-21T05:28:15Z",
+      "verified_at": "2026-12-21T15:01:31Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -417,7 +1201,7 @@
       "expires": "2027-02-03",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136129/vendedor-rutero.aspx",
-      "verified_at": "2026-12-21T05:28:13Z",
+      "verified_at": "2026-12-21T15:01:29Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -493,29 +1277,29 @@
       }
     },
     {
-      "id": "e98906e0fc7822ee",
-      "title": "Responsable De bodega Leon.",
-      "company": "CARGO TRANS",
-      "location": "León, Nicaragua",
-      "department": "León",
+      "id": "1da2cfe62b496f0f",
+      "title": "SUB ADMINISTRADOR DE TIENDA PALI CIUDAD DARIO (MATAGALPA)",
+      "company": "WAL-MART",
+      "location": "Matagalpa, Nicaragua",
+      "department": "Matagalpa",
       "address": null,
       "maps": {
         "precision": "region",
-        "query": "León, Nicaragua",
+        "query": "Matagalpa, Nicaragua",
         "label": "Zona aproximada, no sede de trabajo",
         "evidence": "anuncio_original"
       },
-      "category": "Logística",
+      "category": "Otros",
       "modality": "No especificada",
       "type": "No especificado",
-      "salary": "USD 1–1",
-      "summary": "Descripción Puesto: Supervisar y coordinar todas las actividades operativas y administrativas del Centro de Distribución (CEDI) en León, garantizando la eficiencia en el manejo de inventarios, recepción, despacho. Distribución y entrega de paquetes, asegurando el cumplimiento de ",
-      "published_at": "2026-12-19",
+      "salary": "USD 500–540",
+      "summary": "SUB ADMINISTRADOR DE TIENDA PALI CIUDAD DARIO (MATAGALPA) Administrar los procesos operacionales de la tienda, asegurando la consecución de las metas y la administración efectiva de los recursos disponibles, siguiendo las Normas de Calidad que establece Walmart México y Centroamé",
+      "published_at": "2026-12-20",
       "last_modified_at": null,
-      "expires": "2027-01-11",
+      "expires": "2027-02-03",
       "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136081/supervisor-de-bodega.aspx",
-      "verified_at": "2026-12-21T05:28:47Z",
+      "url": "https://www.tecoloco.com.ni/1136131/administrador.aspx",
+      "verified_at": "2026-12-21T15:01:27Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -566,801 +1350,17 @@
       "career_guide": {
         "version": 1,
         "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Logística",
-        "focus": "Puntualidad, seguridad y control de existencias importan en operaciones.",
+        "occupation_area": "Otros",
+        "focus": "Mostrá logros comprobables y tu disponibilidad real.",
         "cv": [
-          "Detallá tipos de inventario o despacho que manejaste.",
-          "Indicá licencias vigentes solo si el puesto las exige y las tenés.",
-          "Describí prácticas reales de seguridad y orden."
+          "Ordená experiencia y formación desde lo más reciente.",
+          "Describí tareas y resultados que realmente puedas demostrar.",
+          "Ajustá las palabras clave al anuncio sin copiar afirmaciones falsas."
         ],
         "interview": [
-          "¿Qué harías ante una diferencia de inventario?",
-          "¿Cómo priorizás entregas con plazos distintos?",
-          "¿Cómo prevenís accidentes durante la jornada?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "d888586bd69dc7df",
-      "title": "Asistente de Recursos Humanos",
-      "company": "Confidencial",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Administración",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 1–1",
-      "summary": "Administración de Empresas, Ing. Industrial, o carreras a fines. Funciones: Expedientes y documentación: Armar , actualizar, y archivar contratos , constancias, memorandums, permisos, vacaciones, y finiquitos o liquidaciones Nominas y control de tiempo: Recopilar asistencias hora",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136064/asistente-de-recursos-humanos.aspx",
-      "verified_at": "2026-12-21T05:28:45Z",
-      "clarity": {
-        "score": 65,
-        "stars": 4,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Administración",
-        "focus": "Orden, confidencialidad y precisión son habilidades clave que podés demostrar con ejemplos.",
-        "cv": [
-          "Mencioná herramientas ofimáticas que realmente utilizás.",
-          "Describí procesos que organizaste o errores que ayudaste a evitar.",
-          "Resaltá manejo responsable de registros y atención."
-        ],
-        "interview": [
-          "¿Cómo priorizarías documentos urgentes?",
-          "¿Qué harías si encontrás una cifra incorrecta?",
-          "¿Cómo protegés información confidencial?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "94e71b7d626cacdd",
-      "title": "AUXILIAR DE FARMACIA MANAGUA",
-      "company": "Farmacia Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Salud",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 1–1",
-      "summary": "Nuestros valores son la guía en la organización de todos nuestros procesos: servicio al cliente, confianza, compromiso, honestidad, transparencia y esfuerzo. ¡Forma parte de nuestro equipo! FUNCIONES: Cumplir pro activamente políticas y procedimientos operativos. Implementar de m",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136085/farmaceutico.aspx",
-      "verified_at": "2026-12-21T05:28:43Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Salud",
-        "focus": "Priorizá formación acreditada, ética y seguridad de las personas.",
-        "cv": [
-          "Escribí el nombre real de tus acreditaciones vigentes.",
-          "Indicá prácticas o servicios realizados sin revelar datos de pacientes.",
-          "Mencioná protocolos que conocés, no competencias sin respaldo."
-        ],
-        "interview": [
-          "¿Cómo protegés la confidencialidad de un paciente?",
-          "¿Qué hacés cuando una situación supera tus competencias?",
-          "¿Cómo coordinás con colegas en un momento urgente?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "d9e63886362da255",
-      "title": "Dependiente de Farmacia Zumen 7 Sur Plaza España",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Salud",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–350",
-      "summary": "Nuestros valores son la guía en la organización de todos nuestros procesos: servicio al cliente, confianza, compromiso, honestidad, transparencia y esfuerzo. ¡Forma parte de nuestro equipo! FUNCIONES: Cumplir pro activamente políticas y procedimientos operativos. Implementar de m",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136088/dependiente-de-farmacia.aspx",
-      "verified_at": "2026-12-21T05:28:41Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Salud",
-        "focus": "Priorizá formación acreditada, ética y seguridad de las personas.",
-        "cv": [
-          "Escribí el nombre real de tus acreditaciones vigentes.",
-          "Indicá prácticas o servicios realizados sin revelar datos de pacientes.",
-          "Mencioná protocolos que conocés, no competencias sin respaldo."
-        ],
-        "interview": [
-          "¿Cómo protegés la confidencialidad de un paciente?",
-          "¿Qué hacés cuando una situación supera tus competencias?",
-          "¿Cómo coordinás con colegas en un momento urgente?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "3fdbd6cfd30fe996",
-      "title": "Agente de call center Monseñor Lezcano",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Servicios",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–330",
-      "summary": "Se requieren de agentes de call center Requisitos: -Licenciatura o técnico en farmacia, enfermería, química, Médicos, o carreras a fines. -Atención en servicio al cliente de al menos 1 años -Conocimiento en fármacos -Disponibilidad inmediata -Horarios fijo -Edad entre 25-45 años ",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136087/ejecutivo-de-call-center.aspx",
-      "verified_at": "2026-12-21T05:28:39Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Servicios",
-        "focus": "Un trato respetuoso y la confiabilidad cuentan mucho en servicios.",
-        "cv": [
-          "Describí tareas y turnos en los que tenés experiencia.",
-          "Incluí procesos de higiene o servicio que conozcas.",
-          "Mencioná referencias laborales solo con autorización."
-        ],
-        "interview": [
-          "¿Cómo atenderías un reclamo?",
-          "¿Qué harías si falta un insumo indispensable?",
-          "¿Cómo organizás tus tareas en horas de mayor demanda?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "70a63a3f37739b4b",
-      "title": "AUXILIAR DE FARMACIA 9.7 CARRETERA A MASAYA KM8 COLINAS",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Salud",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–500",
-      "summary": "Nuestros valores son la guía en la organización de todos nuestros procesos: servicio al cliente, confianza, compromiso, honestidad, transparencia y esfuerzo. Forma parte de nuestro equipo FUNCIONES: Cumplir pro activamente políticas y procedimientos operativos. Implementar de man",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136090/dependiente-de-farmacia.aspx",
-      "verified_at": "2026-12-21T05:28:37Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Salud",
-        "focus": "Priorizá formación acreditada, ética y seguridad de las personas.",
-        "cv": [
-          "Escribí el nombre real de tus acreditaciones vigentes.",
-          "Indicá prácticas o servicios realizados sin revelar datos de pacientes.",
-          "Mencioná protocolos que conocés, no competencias sin respaldo."
-        ],
-        "interview": [
-          "¿Cómo protegés la confidencialidad de un paciente?",
-          "¿Qué hacés cuando una situación supera tus competencias?",
-          "¿Cómo coordinás con colegas en un momento urgente?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "ad7c233d39c8632a",
-      "title": "Dependiente de Farmacia Las Brisas Linda Vista Monseñor Lezcano",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Salud",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–350",
-      "summary": "Nuestros valores son la guía en la organización de todos nuestros procesos: servicio al cliente, confianza, compromiso, honestidad, transparencia y esfuerzo. ¡Forma parte de nuestro equipo! FUNCIONES: Cumplir pro activamente políticas y procedimientos operativos. Implementar de m",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136091/dependiente-de-farmacia.aspx",
-      "verified_at": "2026-12-21T05:28:35Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Salud",
-        "focus": "Priorizá formación acreditada, ética y seguridad de las personas.",
-        "cv": [
-          "Escribí el nombre real de tus acreditaciones vigentes.",
-          "Indicá prácticas o servicios realizados sin revelar datos de pacientes.",
-          "Mencioná protocolos que conocés, no competencias sin respaldo."
-        ],
-        "interview": [
-          "¿Cómo protegés la confidencialidad de un paciente?",
-          "¿Qué hacés cuando una situación supera tus competencias?",
-          "¿Cómo coordinás con colegas en un momento urgente?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "052d90c045695f92",
-      "title": "Dependiente de Farmacia Ciudad Sandino Doral",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Salud",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–350",
-      "summary": "Nuestros valores son la guía en la organización de todos nuestros procesos: servicio al cliente, confianza, compromiso, honestidad, transparencia y esfuerzo. ¡Forma parte de nuestro equipo! FUNCIONES: Cumplir pro activamente políticas y procedimientos operativos. Implementar de m",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136092/dependiente-de-farmacia.aspx",
-      "verified_at": "2026-12-21T05:28:33Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Salud",
-        "focus": "Priorizá formación acreditada, ética y seguridad de las personas.",
-        "cv": [
-          "Escribí el nombre real de tus acreditaciones vigentes.",
-          "Indicá prácticas o servicios realizados sin revelar datos de pacientes.",
-          "Mencioná protocolos que conocés, no competencias sin respaldo."
-        ],
-        "interview": [
-          "¿Cómo protegés la confidencialidad de un paciente?",
-          "¿Qué hacés cuando una situación supera tus competencias?",
-          "¿Cómo coordinás con colegas en un momento urgente?"
-        ],
-        "ask_employer": [
-          "¿La modalidad es presencial, híbrida o remota?",
-          "¿Cuál es la dirección exacta donde se realizaría el trabajo?",
-          "¿Cuáles son las habilidades indispensables para postular?"
-        ],
-        "published_fields": [
-          "Salario publicado"
-        ],
-        "documented_terms": [],
-        "notice": "Consejos orientativos. No son requisitos oficiales; solo el anuncio original puede confirmarlos."
-      }
-    },
-    {
-      "id": "59d559c59d01b8c6",
-      "title": "Auxiliar de Bodega COLINAS",
-      "company": "Farmacias Saba",
-      "location": "Managua, Nicaragua",
-      "department": "Managua",
-      "address": null,
-      "maps": {
-        "precision": "region",
-        "query": "Managua, Nicaragua",
-        "label": "Zona aproximada, no sede de trabajo",
-        "evidence": "anuncio_original"
-      },
-      "category": "Logística",
-      "modality": "No especificada",
-      "type": "No especificado",
-      "salary": "USD 300–340",
-      "summary": "Estamos en búsqueda de personal responsable, organizado y comprometido para desempeñarse como Auxiliar de Bodega, apoyando en los procesos de recepción, control y organización de mercadería. Principales funciones Recepción y verificación de mercadería. Control y actualización de ",
-      "published_at": "2026-12-19",
-      "last_modified_at": null,
-      "expires": "2027-02-02",
-      "source": "tecoloco",
-      "url": "https://www.tecoloco.com.ni/1136093/auxiliar-de-bodega.aspx",
-      "verified_at": "2026-12-21T05:28:31Z",
-      "clarity": {
-        "score": 85,
-        "stars": 5,
-        "basis": "claridad_del_anuncio",
-        "present": [
-          {
-            "key": "puesto",
-            "label": "Puesto definido",
-            "points": 25
-          },
-          {
-            "key": "empresa",
-            "label": "Nombre del empleador",
-            "points": 20
-          },
-          {
-            "key": "zona",
-            "label": "Departamento identificado",
-            "points": 15
-          },
-          {
-            "key": "salario",
-            "label": "Remuneración publicada",
-            "points": 15
-          },
-          {
-            "key": "fecha",
-            "label": "Fecha de publicación",
-            "points": 10
-          }
-        ],
-        "missing": [
-          {
-            "key": "modalidad",
-            "label": "Modalidad publicada",
-            "points": 10
-          },
-          {
-            "key": "contrato",
-            "label": "Tipo de contrato",
-            "points": 5
-          }
-        ],
-        "employer_verified": false,
-        "employer_evidence": null,
-        "warning": "No representa opiniones, seguridad ni reputación de la empresa"
-      },
-      "career_guide": {
-        "version": 1,
-        "basis": "recomendaciones_generales_por_oficio",
-        "occupation_area": "Logística",
-        "focus": "Puntualidad, seguridad y control de existencias importan en operaciones.",
-        "cv": [
-          "Detallá tipos de inventario o despacho que manejaste.",
-          "Indicá licencias vigentes solo si el puesto las exige y las tenés.",
-          "Describí prácticas reales de seguridad y orden."
-        ],
-        "interview": [
-          "¿Qué harías ante una diferencia de inventario?",
-          "¿Cómo priorizás entregas con plazos distintos?",
-          "¿Cómo prevenís accidentes durante la jornada?"
+          "¿Qué te interesa de este puesto y por qué?",
+          "Contame una situación difícil y cómo la resolviste.",
+          "¿Qué necesitás saber de la jornada, el contrato y la sede?"
         ],
         "ask_employer": [
           "¿La modalidad es presencial, híbrida o remota?",
@@ -1397,7 +1397,7 @@
       "expires": "2027-02-02",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136104/tecnico-en-telecomunicaciones.aspx",
-      "verified_at": "2026-12-21T05:28:29Z",
+      "verified_at": "2026-12-21T15:01:45Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1495,7 +1495,7 @@
       "expires": "2026-12-27",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136106/electricista.aspx",
-      "verified_at": "2026-12-21T05:28:27Z",
+      "verified_at": "2026-12-21T15:01:43Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -1593,7 +1593,7 @@
       "expires": "2027-01-30",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136112/asistente-de-compras.aspx",
-      "verified_at": "2026-12-21T05:28:25Z",
+      "verified_at": "2026-12-21T15:01:41Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -1691,7 +1691,7 @@
       "expires": "2027-01-30",
       "source": "tecoloco",
       "url": "https://www.tecoloco.com.ni/1136114/otros-empleos.aspx",
-      "verified_at": "2026-12-21T05:28:23Z",
+      "verified_at": "2026-12-21T15:01:39Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -1787,7 +1787,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/23ad2c58-c94e-4bc4-ab93-869e9f9903d6",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1881,7 +1881,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/b648a044-cee5-4292-9637-6e842faedad1",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -1975,7 +1975,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/b14aebff-77f4-4087-96e4-2512431d362d",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2069,7 +2069,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/edd08ae5-9783-4f84-a088-b280afebcc63",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2165,7 +2165,7 @@
       "expires": null,
       "source": "ats-smartrecruiters-deliveryhero",
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167675612-category-sr-analyst",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "requirements": "Buena actitud de negociación. Experiencia en retail o consumo masivo Experiencia en promociones, descuentos, rutas de precio y portafolio de productos. Dominio de herramientas de análisis (Google sheets, Power BI, Power Query, etc.).",
       "benefits": "En PedidosYa, el impacto no se mide solo en resultados sino en cómo los alcanzamos. Buscamos al mejor talento: personas que vibren con nuestros valores, la forma en la que pensamos, decidimos y colaboramos todos los días. Lo que lográs es clave, pero el “cómo” lo hacés es lo que nos define. Jugando en equipo, hacemos que el negocio y nuestro ecosistema sigan creciendo, mientras le simplificamos el día a día a millones de personas. 👉 Conocé nuestros valores aquí . La diversida",
       "clarity": {
@@ -2269,7 +2269,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/a64fdef3-fd41-4533-81a6-cc211c17a7cb",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2365,7 +2365,7 @@
       "expires": null,
       "source": "ats-smartrecruiters-deliveryhero",
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167306839-account-executive-manager",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "requirements": "Formación y experiencia: Profesional en Administración, Ingeniería Industrial, Marketing o afines, con sólida trayectoria en gestión comercial y ventas. Liderazgo comercial: +2 años de experiencia liderando y desarrollando equipos de ventas (Account Executives) para alcanzar metas mensuales desafiantes. Visión de negocio: Conocimiento del mercado local en Nicaragua y del ecosistema de delivery / quick-commerce para detectar oportunidades de crecimiento. Perfil analítico y financiero: Manejo avanzado de Excel y Google Workspace, con criterio para evaluar la rentabilidad de cuentas, presupuestos y salud de cartera. Negociación y auton",
       "benefits": "Crear valor para un gran ecosistema de negocios, con foco en la persona usuaria, porque somos user centric. Jugar en equipo siempre. Moverte a la velocidad de tus ideas. Aprender, desarrollarte y reinventarte. Generar impacto positivo en las personas y el planeta. Trabajar en #ModoPeYa: nuestra manera de trabajar focalizada en la flexibilidad y orientada a lograr un buen balance dentro y fuera de la oficina. En PedidosYa, el impacto no se mide solo en resultados sino en cómo ",
       "clarity": {
@@ -2469,7 +2469,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/29653b1c-b759-43b5-b623-5880602a69d4",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2563,7 +2563,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/a9dae1d4-c7ba-4cb1-a0b5-26871d09fd43",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2657,7 +2657,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/ef4bd2bf-ff5d-4ca8-a3a9-0d3869066319",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2751,7 +2751,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/6d120842-6126-407d-810a-98de64a4f885",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2845,7 +2845,7 @@
       "expires": null,
       "source": "ats-ashby-hirehangar",
       "url": "https://jobs.ashbyhq.com/hirehangar/2d389ccd-21b7-4bbe-815d-fbcc173bd533",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 85,
         "stars": 5,
@@ -2939,7 +2939,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/b69fdcc9-d31f-45d1-afa2-67e7d9decc90",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3032,7 +3032,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/c4cd9804-c0e0-4d8e-994d-276f1ae3efa3",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3125,7 +3125,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/ce093aff-a579-4a7b-a831-2b57f2deed6e",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3218,7 +3218,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/ebabe9d1-ef79-4992-ac69-724eea205e73",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3311,7 +3311,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/136d8126-0576-4705-afe5-7f6f024f4712",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3404,7 +3404,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/259bfe17-08df-416b-983e-2f359ec5305a",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3497,7 +3497,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/2a591c14-216c-4b12-b75f-37de64dc24ef",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3590,7 +3590,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/60af5265-976d-40a4-a37e-d33f545e2ef2",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3683,7 +3683,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4aa08bb3-14e5-4bba-9165-64857ba4a2f8",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3776,7 +3776,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/33a340dd-a8a5-4020-933b-30d1798c4bc9",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3869,7 +3869,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/62b933d1-8e5a-46e0-b899-bb3ebc49d028",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -3962,7 +3962,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/9b2edc85-9446-493a-803e-642308361c89",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4055,7 +4055,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/9f782d58-e35a-4d91-a337-cdd3287d7407",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4148,7 +4148,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/3d8566d6-a539-4987-b5e5-5009e4c2c3ef",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4241,7 +4241,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4e046f3b-9e8f-4f50-bffa-51a287f24c51",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4334,7 +4334,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/7efb50ba-07c0-4947-9c7f-5c57662a2d20",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4427,7 +4427,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/d3380f72-9d7f-48ba-9974-b6f6b574fa22",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4520,7 +4520,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/476d787d-2b7a-455e-9d5a-562279e11e0a",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4613,7 +4613,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/9ab4a6e4-5703-4273-8405-7a889723a745",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4706,7 +4706,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/b48f4523-d265-483b-89cf-47c8c1018285",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4799,7 +4799,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/ee64f62b-1850-4d5c-b6bc-54c4b8b62968",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4892,7 +4892,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/afcca9eb-1385-455d-beb6-00f0bd7db1d6",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -4985,7 +4985,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/cf3f9cad-495e-45a6-9fda-61427668ba76",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5078,7 +5078,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/e1ebca95-ecaf-4cd5-bfc5-2d1f721c3d0b",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5171,7 +5171,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/fa205f5d-0d03-48b1-a7d9-345e9c866e8d",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5264,7 +5264,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/1a5cbeb9-792f-47ae-9124-df6888b14778",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5357,7 +5357,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/54c75488-ee8c-493d-b1e4-5c77734195db",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5450,7 +5450,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/946792fe-eab5-47f6-98c0-bb5ae963f3f7",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5543,7 +5543,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/ed7a0004-4c3d-4404-abb4-3d4cd80ea905",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5636,7 +5636,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/5dcf33db-e57c-414c-a4f6-ff34a152f29e",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5729,7 +5729,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/7fa425ac-2882-478b-8807-cdadde3eb21b",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5822,7 +5822,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/a85da7c7-d21a-4ef0-9f42-045e1dce9dd9",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -5915,7 +5915,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/c6108dc5-d841-4020-9a7c-7be0976c995e",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6008,7 +6008,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/9db7cfe9-e1af-401f-b4c7-9187b36c7ff4",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6101,7 +6101,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/4c13712f-487d-4ad0-b94c-4b6da21d3582",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6194,7 +6194,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/52262460-4228-4d92-9e7a-d29441207605",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6287,7 +6287,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/b547a965-7274-42d9-b881-f7d8618dce1e",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6380,7 +6380,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/d901dfb6-3d68-4833-9e7d-4cddacc76dd3",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6473,7 +6473,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/65e37c13-01b7-48d3-8be3-463829fad9f9",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6566,7 +6566,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/88bfce0a-884a-475a-8b22-682c46c471d4",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6659,7 +6659,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/a0de0893-0208-49b1-9bb9-cce493029b9f",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6752,7 +6752,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/f2baed4c-1fe7-466f-80d3-190c6365864e",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6845,7 +6845,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/94d0e117-0f91-493e-9e22-71f19f0cba85",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -6938,7 +6938,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/c6cd2838-4d84-4116-9b33-92976b159c3b",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7031,7 +7031,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/e93b54d0-6183-4bac-a344-5e0c1365b9d8",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7124,7 +7124,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/eeffd76c-5058-42a4-90d6-68fb7757fd3b",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7217,7 +7217,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/0f974076-54b1-4c83-b47d-f6e2457fe562",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7310,7 +7310,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/23ced3f9-4427-4daf-8689-a0b245054896",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7403,7 +7403,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/a3da35cd-c297-43d1-93e0-4b47ea3090bc",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7496,7 +7496,7 @@
       "expires": null,
       "source": "ats-lever-bluelightconsulting",
       "url": "https://jobs.lever.co/bluelightconsulting/b9f7082d-8ba6-42ba-8070-3dc7bcf8f30d",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 75,
         "stars": 4,
@@ -7591,7 +7591,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/65d38f9c-aeca-4078-b3ea-304b9b71b0d1",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -7688,7 +7688,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/8b2bfad6-d953-43f2-acdd-dd164f3f66fb",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -7785,7 +7785,7 @@
       "expires": null,
       "source": "ats-lever-freebalance.com",
       "url": "https://jobs.lever.co/freebalance.com/278fc1d7-94ec-464e-bdc7-5a459ca02e3a",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 65,
         "stars": 4,
@@ -7880,7 +7880,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/4996877007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -7973,7 +7973,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5310588007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8066,7 +8066,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259052007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8159,7 +8159,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5208655007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8252,7 +8252,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5228923007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8345,7 +8345,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5119495007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8438,7 +8438,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5150186007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8531,7 +8531,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5119294007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8624,7 +8624,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259021007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8717,7 +8717,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259468007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8810,7 +8810,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5262679007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8903,7 +8903,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5179963007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -8996,7 +8996,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259029007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9089,7 +9089,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220262007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9182,7 +9182,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259446007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9275,7 +9275,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5005205007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9368,7 +9368,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5123118007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9461,7 +9461,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5324901007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9554,7 +9554,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5224376007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9647,7 +9647,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5093540007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9740,7 +9740,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5330562007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9833,7 +9833,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5310589007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -9926,7 +9926,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5136563007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -10019,7 +10019,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5322084007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -10112,7 +10112,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5259057007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -10205,7 +10205,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5220676007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -10298,7 +10298,7 @@
       "expires": null,
       "source": "ats-greenhouse-powerdigitalmarketing",
       "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5257406007",
-      "verified_at": "2026-12-21T05:28:10Z",
+      "verified_at": "2026-12-21T15:01:08Z",
       "clarity": {
         "score": 55,
         "stars": 3,
@@ -10381,7 +10381,7 @@
       "focus": "Oficios y empleo local",
       "color": "#fbbf7a",
       "last_success": null,
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "no_disponible",
       "jobs_count": 0
     },
@@ -10393,8 +10393,8 @@
       "collection": "crawler",
       "focus": "Empresas y profesionales",
       "color": "#b8b5ff",
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 18
     },
@@ -10551,7 +10551,7 @@
       "focus": "ONG y cooperación humanitaria",
       "color": "#f3a7a7",
       "last_success": null,
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "requiere_configuracion",
       "jobs_count": 0
     },
@@ -10587,8 +10587,8 @@
         "Granada, Nicaragua",
         "Masaya, Nicaragua"
       ],
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 50
     },
@@ -10609,8 +10609,8 @@
       "locations": [
         "Managua, Nicaragua"
       ],
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 3
     },
@@ -10632,8 +10632,8 @@
       "locations": [
         "Remote - Nicaragua"
       ],
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 27
     },
@@ -10654,8 +10654,8 @@
       "locations": [
         "Nicaragua - Managua"
       ],
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 10
     },
@@ -10676,8 +10676,8 @@
       "locations": [
         "Managua, Nicaragua"
       ],
-      "last_success": "2026-12-21T05:28:10Z",
-      "last_attempt": "2026-12-21T05:28:10Z",
+      "last_success": "2026-12-21T15:01:08Z",
+      "last_attempt": "2026-12-21T15:01:08Z",
       "status": "actualizada",
       "jobs_count": 2
     }
@@ -10685,21 +10685,21 @@
   "facets": {
     "department": {
       "Nicaragua": 37,
-      "Managua": 34,
-      "León": 14,
+      "Managua": 29,
+      "León": 13,
       "Granada": 12,
       "Masaya": 12,
-      "Matagalpa": 1
+      "Chontales": 3,
+      "Estelí": 2,
+      "Matagalpa": 2
     },
     "category": {
-      "Otros": 61,
+      "Otros": 67,
       "Tecnología": 30,
-      "Ventas": 6,
-      "Salud": 5,
+      "Ventas": 8,
       "Industria": 3,
-      "Logística": 2,
-      "Servicios": 2,
-      "Administración": 1
+      "Logística": 1,
+      "Servicios": 1
     },
     "modality": {
       "Remoto": 87,
